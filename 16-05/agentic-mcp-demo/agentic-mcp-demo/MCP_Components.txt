@@ -1,0 +1,41 @@
+MCP components:
+
+HOST: User interface (Claude Desktop/IDE)
+CLIENT: Internal Connection Layer Inside the host
+SERVER: Connection to Data/Tool
+TRANSPORT: Communication pipeline: Two types of transport
+1. stdio (standard I/O)
+2. SSE (Server Sent Events)
+
+pip show langchain_community
+Name: langchain-community
+Version: 0.0.38
+
+Prompt Framework:
+Role/Persona: Who should AI act as
+Context: ( information around the requirement )
+Task: What should AI do?
+Constraints: ( what to avoid/consider/guardrails )
+Output Format: How and in what format are we execting the response from AI ( json/excel/txt etc..)
+Evaluation Criteria: ( how does an acceptable response look like - pprovide examples of the required output)
+
+
+Act as {role}
+context:
+[business background, problem, audience]
+task:
+[specific action required]
+constraints:
+[budget, timeline, region, compliance, tone, assumption]
+output format:
+[bullet points, md file, tabular, json, executive summary]
+evaluation criteria:
+[answer should be practical, concise, leadership ready, always include risk, dependency]
+
+COSTAR PROMPTING:
+C - Context
+O - Objective
+S - Style
+T - Tone
+A - Audience
+R - Response Format

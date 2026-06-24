@@ -1,0 +1,133 @@
+{
+    "q_table": {
+        "api_service|low|medium|low|night_idle": {
+            "keep_running": 7.09,
+            "scale_down": 0.0,
+            "move_to_spot": 0.0,
+            "schedule_shutdown": 179.02,
+            "resize_instance": 0.0
+        }
+    },
+    "reward_history": [
+        {
+            "timestamp": "2026-05-23T08:59:04.957284",
+            "workload_id": "APP-CRM-001",
+            "state": "api_service|low|medium|low|night_idle",
+            "action": "keep_running",
+            "decision_mode": "exploitation",
+            "reward": 5,
+            "q_values_after_update": {
+                "keep_running": 2.0,
+                "scale_down": 0.0,
+                "move_to_spot": 0.0,
+                "schedule_shutdown": 0.0,
+                "resize_instance": 0.0
+            }
+        },
+        {
+            "timestamp": "2026-05-23T08:59:12.826870",
+            "workload_id": "APP-CRM-001",
+            "state": "api_service|low|medium|low|night_idle",
+            "action": "keep_running",
+            "decision_mode": "exploitation",
+            "reward": 5,
+            "q_values_after_update": {
+                "keep_running": 3.84,
+                "scale_down": 0.0,
+                "move_to_spot": 0.0,
+                "schedule_shutdown": 0.0,
+                "resize_instance": 0.0
+            }
+        },
+        {
+            "timestamp": "2026-05-23T08:59:18.423687",
+            "workload_id": "APP-CRM-001",
+            "state": "api_service|low|medium|low|night_idle",
+            "action": "keep_running",
+            "decision_mode": "exploitation",
+            "reward": 5,
+            "q_values_after_update": {
+                "keep_running": 5.53,
+                "scale_down": 0.0,
+                "move_to_spot": 0.0,
+                "schedule_shutdown": 0.0,
+                "resize_instance": 0.0
+            }
+        },
+        {
+            "timestamp": "2026-05-23T08:59:25.471132",
+            "workload_id": "APP-CRM-001",
+            "state": "api_service|low|medium|low|night_idle",
+            "action": "keep_running",
+            "decision_mode": "exploitation",
+            "reward": 5,
+            "q_values_after_update": {
+                "keep_running": 7.09,
+                "scale_down": 0.0,
+                "move_to_spot": 0.0,
+                "schedule_shutdown": 0.0,
+                "resize_instance": 0.0
+            }
+        },
+        {
+            "timestamp": "2026-05-23T08:59:32.031895",
+            "workload_id": "APP-CRM-001",
+            "state": "api_service|low|medium|low|night_idle",
+            "action": "schedule_shutdown",
+            "decision_mode": "exploration",
+            "reward": 125,
+            "q_values_after_update": {
+                "keep_running": 7.09,
+                "scale_down": 0.0,
+                "move_to_spot": 0.0,
+                "schedule_shutdown": 52.27,
+                "resize_instance": 0.0
+            }
+        },
+        {
+            "timestamp": "2026-05-23T08:59:38.935446",
+            "workload_id": "APP-CRM-001",
+            "state": "api_service|low|medium|low|night_idle",
+            "action": "schedule_shutdown",
+            "decision_mode": "exploitation",
+            "reward": 125,
+            "q_values_after_update": {
+                "keep_running": 7.09,
+                "scale_down": 0.0,
+                "move_to_spot": 0.0,
+                "schedule_shutdown": 98.09,
+                "resize_instance": 0.0
+            }
+        },
+        {
+            "timestamp": "2026-05-23T08:59:46.146678",
+            "workload_id": "APP-CRM-001",
+            "state": "api_service|low|medium|low|night_idle",
+            "action": "schedule_shutdown",
+            "decision_mode": "exploitation",
+            "reward": 125,
+            "q_values_after_update": {
+                "keep_running": 7.09,
+                "scale_down": 0.0,
+                "move_to_spot": 0.0,
+                "schedule_shutdown": 140.24,
+                "resize_instance": 0.0
+            }
+        },
+        {
+            "timestamp": "2026-05-23T09:22:28.193870",
+            "workload_id": "APP-CRM-001",
+            "state": "api_service|low|medium|low|night_idle",
+            "action": "schedule_shutdown",
+            "decision_mode": "exploitation",
+            "reward": 125,
+            "q_values_after_update": {
+                "keep_running": 7.09,
+                "scale_down": 0.0,
+                "move_to_spot": 0.0,
+                "schedule_shutdown": 179.02,
+                "resize_instance": 0.0
+            }
+        }
+    ]
+}

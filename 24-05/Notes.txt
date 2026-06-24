@@ -1,0 +1,14 @@
+ReinformentLearning:
+----------------------
+Algorithms:
+1. Q-Learning
+2. SARSA
+3. Deep Q-Network (DQN)
+4. Policy Gradient
+5. Actor-Critic 
+
+
+https://adk.dev/a2a/quickstart-exposing/
+https://adk.dev/a2a/quickstart-consuming/
+
+https://www.linkedin.com/in/sadhna-ml/

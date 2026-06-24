@@ -1,0 +1,79 @@
+{
+    "historical_cases": [
+        {
+            "case_id": "CASE-1001",
+            "issue_type": "vendor_delay",
+            "region": "North",
+            "priority": "high",
+            "customer_tier": "gold",
+            "resolution": "Expedite shipment from alternate warehouse",
+            "outcome": "successful"
+        },
+        {
+            "case_id": "CASE-1002",
+            "issue_type": "inventory_shortage",
+            "region": "West",
+            "priority": "medium",
+            "customer_tier": "silver",
+            "resolution": "Split order and backorder remaining quantity",
+            "outcome": "successful"
+        },
+        {
+            "case_id": "CASE-1003",
+            "issue_type": "vendor_delay",
+            "region": "North",
+            "priority": "high",
+            "customer_tier": "gold",
+            "resolution": "Expedite shipment from alternate warehouse",
+            "outcome": "successful"
+        },
+        {
+            "case_id": "CASE-2001",
+            "issue_type": "vendor_delay",
+            "region": "North",
+            "priority": "high",
+            "customer_tier": "gold",
+            "resolution": "Expedite shipment from alternate warehouse",
+            "outcome": "successful"
+        },
+        {
+            "case_id": "CASE-2002",
+            "issue_type": "inventory_shortage",
+            "region": "South",
+            "priority": "high",
+            "customer_tier": "platinum",
+            "resolution": "Expedite emergency inventory replenishment from alternate suppliers and prioritize fulfillment of the affected orders.",
+            "outcome": "successful"
+        },
+        {
+            "case_id": "CASE-3002",
+            "issue_type": "inventory_shortage",
+            "region": "South",
+            "priority": "high",
+            "customer_tier": "platinum",
+            "resolution": "Expedite emergency inventory replenishment from alternate suppliers and prioritize fulfillment of the affected orders.",
+            "outcome": "successful"
+        },
+        {
+            "case_id": "CASE-3004",
+            "issue_type": "inventory_shortage",
+            "region": "South",
+            "priority": "high",
+            "customer_tier": "platinum",
+            "resolution": "Expedite emergency inventory replenishment from alternate suppliers and prioritize fulfillment of the affected orders.",
+            "outcome": "successful"
+        },
+        {
+            "case_id": "CASE-3005",
+            "issue_type": "vendor_delay",
+            "region": "West",
+            "priority": "medium",
+            "customer_tier": "silver",
+            "resolution": "Split the order and backorder the remaining quantity.",
+            "outcome": "successful"
+        }
+    ],
+    "learning_feedback": [
+        
+    ]
+}

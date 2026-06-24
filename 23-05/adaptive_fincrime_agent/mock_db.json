@@ -1,0 +1,63 @@
+{
+    "investigation_memory": [
+        {
+            "case_id": "FC-1001",
+            "alert_type": "account_takeover",
+            "transaction_amount": 180000,
+            "country_risk": "high",
+            "device_change": true,
+            "new_beneficiary": true,
+            "velocity_risk": "high",
+            "analyst_disposition": "confirmed_suspicious",
+            "final_action": "Freeze account and escalate to fraud investigation team"
+        },
+        {
+            "case_id": "FC-1002",
+            "alert_type": "cross_border_transfer",
+            "transaction_amount": 25000,
+            "country_risk": "medium",
+            "device_change": false,
+            "new_beneficiary": false,
+            "velocity_risk": "low",
+            "analyst_disposition": "false_positive",
+            "final_action": "Close alert with business justification"
+        },
+        {
+            "case_id": "FC-1003",
+            "alert_type": "account_takeover",
+            "transaction_amount": 220000,
+            "country_risk": "high",
+            "device_change": true,
+            "new_beneficiary": true,
+            "velocity_risk": "high",
+            "analyst_disposition": "confirmed_suspicious",
+            "final_action": "Freeze account and initiate customer verification"
+        },
+        {
+            "case_id": "FC-2001",
+            "alert_type": "account_takeover",
+            "transaction_amount": 210000,
+            "country_risk": "high",
+            "device_change": true,
+            "new_beneficiary": true,
+            "velocity_risk": "high",
+            "analyst_disposition": "confirmed_suspicious",
+            "final_action": "Freeze account and escalate to fraud investigation team"
+        }
+    ],
+    "analyst_feedback": [
+        {
+            "timestamp": "2026-05-22T20:31:31.403178",
+            "case_id": "FC-2001",
+            "alert_type": "account_takeover",
+            "transaction_amount": 210000,
+            "country_risk": "high",
+            "device_change": true,
+            "new_beneficiary": true,
+            "velocity_risk": "high",
+            "agent_recommendation": "Risk Classification: High Risk  \nRecommended Analyst Action: Freeze account and escalate to fraud investigation team  \nReason: The case shares multiple high-risk indicators with prior confirmed suspicious cases, including the same alert type, high country risk, device change, new beneficiary, and high velocity risk, along with a significant transaction amount.  \nLearning Signal: Similar cases have led to confirmed suspicious outcomes, indicating a pattern of fraudulent behavior.  \nConfidence: High  \nControls / Caution: Ensure thorough verification of customer identity and transaction legitimacy before any further actions are taken.",
+            "analyst_disposition": "confirmed_suspicious",
+            "final_action": "Freeze account and escalate to fraud investigation team"
+        }
+    ]
+}

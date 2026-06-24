@@ -1,0 +1,25 @@
+Troubleshooting CREW AI use with Streamlit and mcp
+------------------------------------------------------
+
+No shadowing — no mcp.py or mcp/ folder in your project dir. So this is almost certainly the Python-mismatch case: pip install mcp landed in one environment, but Streamlit is running with another. Let's verify directly by running both through your venv's Python explicitly and skipping whatever streamlit/pip is on PATH.
+
+Run these one at a time from PowerShell:
+
+
+C:\Users\Gaurav\IITM_Agentic_AI\.venv\Scripts\python.exe -c "import sys; print(sys.executable)"
+C:\Users\Gaurav\IITM_Agentic_AI\.venv\Scripts\python.exe -m pip show mcp
+C:\Users\Gaurav\IITM_Agentic_AI\.venv\Scripts\python.exe -c "import mcp; print(mcp.__file__)"
+Expected:
+
+First prints C:\Users\Gaurav\IITM_Agentic_AI\.venv\Scripts\python.exe
+Second prints package info including a Location under .venv\Lib\site-packages
+Third prints a path under .venv\Lib\site-packages\mcp\...
+If any of those three doesn't match (especially pip show mcp showing "Package(s) not found" or a different Location), that's your culprit. Then install into the venv explicitly:
+
+
+C:\Users\Gaurav\IITM_Agentic_AI\.venv\Scripts\python.exe -m pip install --upgrade mcp "crewai-tools[mcp]"
+And launch Streamlit through the venv's Python so there's no ambiguity:
+
+
+C:\Users\Gaurav\IITM_Agentic_AI\.venv\Scripts\python.exe -m streamlit run streamlit_itops_crew.py
+Paste the output of those three diagnostic commands if it still fails after that — that'll tell us exactly where mcp actually lives vs where Streamlit is looking

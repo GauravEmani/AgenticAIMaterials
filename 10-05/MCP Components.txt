@@ -1,0 +1,52 @@
+MCP Components:
+
+HOST: USER INTERFACE(CLAUDE DESKTOP/IDE)
+CLIENT: INTERNAL CONNECTION LAYER INSIDE THE HOST
+SERVER: CONNECTOR TO DATA/TOOL
+TRANSPORT: COMMUNICATION PIPELINE: TWO TYPES OF TRANSPORT:
+1) stdio(standard I/O)
+2) SSE(Server sent events)
+
+
+pip show langchain
+Name: langchain
+Version: 1.2.18
+
+pip show langchain_core
+Name: langchain-core
+Version: 1.3.3
+
+pip show langchain_community
+Name: langchain-community
+Version: 0.0.38
+
+COSTAR PROMTING:
+C> CONTEXT
+O> OBJECTIVE
+S> STYLE
+T> TONE
+A> AUDIENCE
+R> RESPONSE FORMAT
+
+
+Prompt Framework:
+Role/Persona: Who should AI act as:
+Context: ( info to refer)
+Task: what exactly AI should DO
+Constraints: (avoid/consider)
+Output Format: (response structure)
+Evaluation criteria: (how does the good response look like)
+
+Act as {role}
+context:
+[business backgrpund, problem, audience]
+task:
+[specific action required]
+constrainsts:
+[budget, timeline, region, compliance, tone, assumption]\
+output format:
+[bullut points, md file, tabular, json, executive summary]
+Evaluation criteria:
+the ans should be practice concise, leadership ready alwaysinclude risk , dependency]
+
+

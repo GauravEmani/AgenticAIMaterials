@@ -1,0 +1,11 @@
+mcp
+python-dotenv
+openai
+
+langchain
+langchain-openai
+langchain-mcp-adapters
+langgraph
+
+crewai
+crewai-tools

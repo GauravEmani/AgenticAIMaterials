@@ -1,0 +1,34 @@
+CloudSync API Reference
+=======================
+
+Authentication
+---------------
+All requests must include an API key in the Authorization header:
+    Authorization: Bearer <YOUR_API_KEY>
+API keys are created in the Dashboard under Settings > API Keys. Keys are scoped
+to a single workspace and can be rotated at any time. A request without a valid
+key returns HTTP 401 Unauthorized.
+
+Rate Limits
+-----------
+The Free tier allows 60 requests per minute. The Pro tier allows 600 requests
+per minute. When the limit is exceeded the API returns HTTP 429 Too Many Requests
+along with a Retry-After header indicating how many seconds to wait.
+
+Endpoints
+---------
+POST /v1/files          Upload a new file. Max size is 50 MB on Free, 2 GB on Pro.
+GET  /v1/files/{id}     Retrieve metadata for a single file.
+GET  /v1/files          List all files in the workspace (paginated, 100 per page).
+DELETE /v1/files/{id}   Permanently delete a file. This action cannot be undone.
+
+Pagination
+----------
+List endpoints return a "next_cursor" field. Pass it as the "cursor" query
+parameter to fetch the next page. When "next_cursor" is null, there are no more
+results.
+
+Error Format
+------------
+Errors are returned as JSON: {"error": {"code": "...", "message": "..."}}.
+Common codes: invalid_api_key, rate_limited, file_too_large, not_found.

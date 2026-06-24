@@ -1,0 +1,31 @@
+CloudSync Troubleshooting Guide
+===============================
+
+Upload fails with "file_too_large"
+-----------------------------------
+The Free tier caps uploads at 50 MB. Either compress the file, split it into
+smaller parts, or upgrade to the Pro tier which supports files up to 2 GB.
+
+Receiving HTTP 401 Unauthorized
+-------------------------------
+This means the API key is missing, malformed, or revoked. Verify the
+Authorization header is exactly "Bearer <key>" with a single space, and confirm
+the key is still active in Settings > API Keys. Rotating a key immediately
+invalidates the previous one.
+
+Receiving HTTP 429 Too Many Requests
+------------------------------------
+You have exceeded your rate limit. Read the Retry-After response header and wait
+that many seconds before retrying. Implement exponential backoff for production
+clients. Upgrading to Pro raises the limit from 60 to 600 requests per minute.
+
+Sync stuck in "pending" state
+-----------------------------
+A sync stays pending while files are being processed server-side. If it remains
+pending for more than 15 minutes, cancel the sync from the Dashboard and start a
+new one. Persistent failures usually indicate a corrupted source file.
+
+Deleted file still appears in listings
+---------------------------------------
+List results are cached for up to 60 seconds. After deleting a file, allow one
+minute for the listing to reflect the change.

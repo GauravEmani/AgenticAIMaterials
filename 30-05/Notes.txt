@@ -1,0 +1,24 @@
+1. Load Documents
+2. Split Docs into chunks
+3. Create Embeddings
+4. Save to Vector DB
+5. User query - Embeddings
+6. Semantic Search
+7. Ranked Results
+8. Answer from llm
+
+
+Load Documents:
+There are various ways to load documents.
+
+
+
+Split docs into Chunks:
+
+
+
+Create Embeddings:
+
+
+
+Save to Vector DB
